@@ -3,24 +3,32 @@
 :root {
   --background: #ffffff;
   --foreground: #171717;
+  /* Neenga ketta Urbanist font variable */
+  --font-urbanist: var(--font-urbanist); 
 }
 
 @theme inline {
   --color-background: var(--background);
   --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
+  
+  /* --- CUSTOM COLORS --- */
+  --color-primary-500: #4078BF;
+  --color-gray-text: #545C66;
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+  --color-primary-100: #D9E4F2;
+
+
+  /* --- CUSTOM FONTS --- */
+  --font-urbanist: var(--font-urbanist), ui-sans-serif, system-ui;
+
+  /* --- CUSTOM SHADOWS --- */
+  --shadow-hero-shadow: 8px 8px 20px 0 rgba(59, 130, 246, 0.80);
+  --shadow-btn-shadow: 0 4px 20px 0 rgba(60, 60, 67, 0.10);
 }
 
 body {
   background: var(--background);
   color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  /* Full app-kum Urbanist font apply aaga */
+  font-family: var(--font-urbanist);
 }
