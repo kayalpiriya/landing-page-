@@ -6,6 +6,7 @@ import Benefits from "@/components/Benefits";
 import Testimonials from "@/components/Testimonials";
 import Pricing from "@/components/Pricing";
 import FAQAndCTA from "@/components/FAQndCTA";
+import Footer from "@/components/Footer";
 export default function Home() {
   return (
     <main style={{
@@ -21,6 +22,7 @@ export default function Home() {
 <Testimonials />
 <Pricing />
 <FAQAndCTA />
+<Footer />
     </main>
   );
 }
